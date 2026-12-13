@@ -5,12 +5,12 @@
 [![reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/GGOY123/warranty-expired-at-thirty/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
 
 A small Python program that writes one product review of being
-human to `/output/entry.txt`. Lovely planet. Awful controls.
-The body bites its own cheek and chokes on its own spit.
+human to `/output/entry.txt`. Five stars for sunsets.
+Minus three for the 2014 replay at night.
 
 ## Output
 
-A single sentence of 23 words and 115 characters, validated before
+A single sentence of 19 words and 111 characters, validated before
 writing: the program throws if the entry is not one line, exceeds
 25 words or 180 characters, lacks a closing star rating, or carries
 leading or trailing whitespace, then writes the line plus a

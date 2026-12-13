@@ -1,11 +1,11 @@
 """Write one product review of being human to /output/entry.txt.
 
-The review praises the planet and faults the controls: three small
-body malfunctions escalate to choking on one's own spit, and the
-two-star rating closes the joke. This pilot line ranked second in
-three independent scorings behind the warranty line, which the
-judge then measured at the 65th percentile, so the pilot tests a
-different mechanism family against the live judge.
+The review does its own star arithmetic: five stars for sunsets,
+minus three because the brain replays a 2014 embarrassment at
+night, landing on two. This pilot tests the rating-arithmetic
+mechanism family after the warranty line measured at the 65th
+percentile and the body-controls line swung between the 92nd and
+77th percentiles across blind rounds.
 
 The program validates the line against the bounty gate (one
 sentence, at most 25 words, closing star rating, 1-180 characters)
@@ -20,8 +20,8 @@ MAX_CHARS = 180
 MAX_WORDS = 25
 
 ENTRY = (
-    "Lovely planet, awful controls: I bite my own cheek, forget why "
-    "I entered rooms, and choke on my own spit — 2 stars."
+    "Five stars for sunsets, minus three because my brain replays "
+    "embarrassing moments from 2014 at night — 2 stars."
 )
 
 
