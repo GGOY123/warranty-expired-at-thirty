@@ -1,10 +1,11 @@
 """Write one product review of being human to /output/entry.txt.
 
-The review stages a return attempt: knees that predict rain meet a
-warranty that expired at thirty, and the two-star rating closes the
-joke. In three independent scorings against the bounty brief this
-line ranked first every time, ahead of the body-controls and
-insurance-exclusion runners-up, and passed the paste-verbatim test.
+The review praises the planet and faults the controls: three small
+body malfunctions escalate to choking on one's own spit, and the
+two-star rating closes the joke. This pilot line ranked second in
+three independent scorings behind the warranty line, which the
+judge then measured at the 65th percentile, so the pilot tests a
+different mechanism family against the live judge.
 
 The program validates the line against the bounty gate (one
 sentence, at most 25 words, closing star rating, 1-180 characters)
@@ -19,8 +20,8 @@ MAX_CHARS = 180
 MAX_WORDS = 25
 
 ENTRY = (
-    "Tried to return mine after my knees started predicting rain, "
-    "but support said the warranty expired at thirty — 2 stars."
+    "Lovely planet, awful controls: I bite my own cheek, forget why "
+    "I entered rooms, and choke on my own spit — 2 stars."
 )
 
 
